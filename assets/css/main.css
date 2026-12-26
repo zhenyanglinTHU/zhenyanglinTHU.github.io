@@ -2702,6 +2702,56 @@ figcaption {
   text-underline-offset: 3px;
 }
 
+.profile-updates section {
+  padding-top: clamp(36px, 5vw, 68px);
+  scroll-margin-top: 80px;
+}
+.profile-updates h2 {
+  margin: 0 0 24px;
+  font-size: clamp(24px, 3vw, 34px);
+}
+.profile-updates dl {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px 40px;
+  margin: 0;
+}
+.profile-updates dl div {
+  padding-left: 18px;
+  border-left: 2px solid #d8b15d;
+}
+.profile-updates dt {
+  font-size: 18px;
+  font-weight: 700;
+}
+.profile-updates dd {
+  margin: 6px 0 0;
+  color: var(--muted);
+}
+.profile-updates ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.profile-updates li {
+  display: grid;
+  grid-template-columns: 6em 1fr;
+  border-top: 1px solid var(--line);
+  padding: 18px 0;
+  line-height: 1.75;
+}
+.profile-updates time, .profile-updates a {
+  color: var(--teal);
+  font-weight: 700;
+}
+#absclaw { scroll-margin-top: 100px; }
+@media (max-width: 900px) {
+  .profile-updates dl { grid-template-columns: 1fr; }
+}
+@media (max-width: 540px) {
+  .profile-updates li { grid-template-columns: 1fr; gap: 4px; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
